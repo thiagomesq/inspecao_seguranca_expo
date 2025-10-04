@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "inspecao_seguranca",
-    "slug": "inspecao_seguranca",
+    "slug": "inspecao-de-seguranca",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -16,7 +16,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.thiagomesq.inspecaodeseguranca"
     },
     "web": {
       "bundler": "metro",
@@ -37,6 +38,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ac70e201-3187-47d6-bba9-ac64f5751195"
+      }
+    },
+    "owner": "thiagomesq"
   }
 }
